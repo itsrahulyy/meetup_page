@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/habuild_memories.html"
+    }
+  ]
+}
